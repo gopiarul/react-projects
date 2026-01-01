@@ -1,0 +1,139 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "gopinath_dev",
+      "fullName": "Gopinath",
+      "profilePic": "https://i.pravatar.cc/100?img=1",
+      "bio": "Python & Django Developer 🚀",
+      "followers": 120,
+      "following": 180
+    },
+    {
+      "id": 2,
+      "username": "tom_codes",
+      "fullName": "Tom",
+      "profilePic": "https://i.pravatar.cc/100?img=2",
+      "bio": "React Learner ⚛️",
+      "followers": 95,
+      "following": 110
+    }
+  ],
+  "profile":{
+      "id": 1,
+      "username": "gopinath_dev",
+      "fullName": "Gopinath",
+      "image": "https://i.pravatar.cc/100?img=1"
+
+  },
+  "suggestion":[
+    {"id": 1,
+      "username": "gopinath_dev",
+      "fullName": "Gopinath",
+      "image": "https://i.pravatar.cc/100?img=1"
+      
+    },
+    {"id": 2,
+      "username": "tom_codes",
+      "fullName": "Tom",
+      "image": "https://i.pravatar.cc/100?img=2",
+      "bio": "React Learner ⚛️"},
+      {
+        "id": 3,
+      "username": "tom",
+      "fullName": "Tom",
+      "image": "https://i.pravatar.cc/100?img=2",
+      "bio": "React Learner ⚛️"
+      }
+  ],
+
+  "posts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "username":"gopinath_dev",
+      "image": "https://picsum.photos/50/50?random=1",
+      "photo":"https://fastly.picsum.photos/id/20/3670/2462.jpg?hmac=CmQ0ln-k5ZqkdtLvVO23LjVAEabZQx2wOaT4pyeG10I",
+      "caption": "Working on my Insta Clone 🔥",
+      "likes": 45,
+      "createdAt": "2025-01-10"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "username":"tom_codes",
+      "image": "https://picsum.photos/50/50?random=2",
+      "photo":"https://picsum.photos/id/1/200/300",
+      "caption": "Learning React step by step 💻",
+      "likes": 30,
+      "createdAt": "2025-01-12"
+    }
+  ],
+
+  "comments": [
+    {
+      "id": 1,
+      "postId": 1,
+      "userId": 2,
+      "text": "Nice project bro 👏"
+    },
+    {
+      "id": 2,
+      "postId": 2,
+      "userId": 1,
+      "text": "Keep going 💪"
+    }
+  ],
+
+  "stories": [
+    {
+      "id": 1,
+      "userId": 1,
+      "image": "https://picsum.photos/30/50?random=3"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "image": "https://picsum.photos/30/50?random=4"
+    }
+  ],
+  "story": [
+    {
+      "id": 1,
+      "username":"gopinath_dev",
+      "image": "https://picsum.photos/50/50?random=1",
+      "photo":"https://fastly.picsum.photos/id/20/3670/2462.jpg?hmac=CmQ0ln-k5ZqkdtLvVO23LjVAEabZQx2wOaT4pyeG10I",
+      "createdAt": "2025-01-10"
+    },
+    {
+      "id": 2,
+      "username":"tom_codes",
+      "image": "https://picsum.photos/50/50?random=1",
+      "photo":"https://picsum.photos/id/1/200/300",
+      "createdAt": "2025-01-12"
+    },
+    {
+      "id": 3,
+      "username":"preethi",
+      "image": "https://picsum.photos/50/50?random=1",
+      "photo":"https://picsum.photos/id/1/200/300",
+      "createdAt": "2025-01-12"
+    }
+  ],
+  "followers": [
+    {
+      "id":101,
+      "username":"gopinath_dev",
+      "image": "https://picsum.photos/50/50?random=1",
+      "photo":"https://fastly.picsum.photos/id/20/3670/2462.jpg?hmac=CmQ0ln-k5ZqkdtLvVO23LjVAEabZQx2wOaT4pyeG10I",
+      "createdAt": "2025-01-10"
+    },
+    {
+      "id": 102,
+      "username":"tom_codes",
+      "image": "https://picsum.photos/50/50?random=1",
+      "photo":"https://picsum.photos/id/1/200/300",
+      "createdAt": "2025-01-12"
+    }
+  ] 
+}
